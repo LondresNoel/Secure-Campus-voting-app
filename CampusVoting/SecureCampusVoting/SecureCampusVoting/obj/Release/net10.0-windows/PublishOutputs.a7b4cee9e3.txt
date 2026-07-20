@@ -1,0 +1,17 @@
+C:\Users\Egonio\Desktop\AppCampusVote\SecureCampusVoting.exe
+C:\Users\Egonio\Desktop\AppCampusVote\SecureCampusVoting.dll
+C:\Users\Egonio\Desktop\AppCampusVote\SecureCampusVoting.deps.json
+C:\Users\Egonio\Desktop\AppCampusVote\SecureCampusVoting.runtimeconfig.json
+C:\Users\Egonio\Desktop\AppCampusVote\SecureCampusVoting.pdb
+C:\Users\Egonio\Desktop\AppCampusVote\BouncyCastle.Cryptography.dll
+C:\Users\Egonio\Desktop\AppCampusVote\Google.Protobuf.dll
+C:\Users\Egonio\Desktop\AppCampusVote\K4os.Compression.LZ4.dll
+C:\Users\Egonio\Desktop\AppCampusVote\K4os.Compression.LZ4.Streams.dll
+C:\Users\Egonio\Desktop\AppCampusVote\K4os.Hash.xxHash.dll
+C:\Users\Egonio\Desktop\AppCampusVote\MySql.Data.dll
+C:\Users\Egonio\Desktop\AppCampusVote\ZstdSharp.dll
+C:\Users\Egonio\Desktop\AppCampusVote\runtimes\win-x64\native\comerr64.dll
+C:\Users\Egonio\Desktop\AppCampusVote\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Egonio\Desktop\AppCampusVote\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Egonio\Desktop\AppCampusVote\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Egonio\Desktop\AppCampusVote\runtimes\win-x64\native\krbcc64.dll

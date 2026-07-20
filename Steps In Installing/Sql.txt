@@ -1,0 +1,5 @@
+CREATE USER 'campus_user'@'%' IDENTIFIED BY 'campus123';
+
+GRANT ALL PRIVILEGES ON secure_campus_voting.* TO 'campus_user'@'%';
+
+FLUSH PRIVILEGES;

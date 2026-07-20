@@ -1,0 +1,300 @@
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.exe
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.deps.json
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.runtimeconfig.json
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.AssemblyReference.cache
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminDashboard.resources
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.LoginForm.resources
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ResultsForm.resources
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentRegisterForm.resources
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentVotingForm.resources
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.SuperAdminDashboard.resources
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.GenerateResource.cache
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfoInputs.cache
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfo.cs
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.CoreCompileInputs.cache
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCa.5D70FBEB.Up2Date
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\refint\SecureCampusVoting.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.genruntimeconfig.cache
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\ref\SecureCampusVoting.dll
+C:\Users\Noel\source\repos\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.CheckVotingStatusForm.resources
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.exe
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.deps.json
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.runtimeconfig.json
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.AssemblyReference.cache
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminDashboard.resources
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.CheckVotingStatusForm.resources
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.LoginForm.resources
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ResultsForm.resources
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentRegisterForm.resources
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentVotingForm.resources
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.SuperAdminDashboard.resources
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.GenerateResource.cache
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfoInputs.cache
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfo.cs
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.CoreCompileInputs.cache
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCa.5D70FBEB.Up2Date
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\refint\SecureCampusVoting.dll
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.genruntimeconfig.cache
+C:\Users\Christoper Baldo\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\ref\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.exe
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.deps.json
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.runtimeconfig.json
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.AssemblyReference.cache
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminDashboard.resources
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.CheckVotingStatusForm.resources
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.LoginForm.resources
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ResultsForm.resources
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentRegisterForm.resources
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentVotingForm.resources
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.SuperAdminDashboard.resources
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.GenerateResource.cache
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfoInputs.cache
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfo.cs
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.CoreCompileInputs.cache
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCa.5D70FBEB.Up2Date
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\refint\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.genruntimeconfig.cache
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Noel\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\ref\SecureCampusVoting.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.exe
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.AssemblyReference.cache
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminDashboard.resources
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.CheckVotingStatusForm.resources
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.LoginForm.resources
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ResultsForm.resources
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ServerConfigForm.resources
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentRegisterForm.resources
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentVotingForm.resources
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.SuperAdminDashboard.resources
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.GenerateResource.cache
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfoInputs.cache
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfo.cs
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.CoreCompileInputs.cache
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCa.5D70FBEB.Up2Date
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\refint\SecureCampusVoting.dll
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.deps.json
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.runtimeconfig.json
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.genruntimeconfig.cache
+C:\Users\Londres Noel P\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\ref\SecureCampusVoting.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.exe
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.deps.json
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.runtimeconfig.json
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.AssemblyReference.cache
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminDashboard.resources
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.CheckVotingStatusForm.resources
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.LoginForm.resources
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ResultsForm.resources
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ServerConfigForm.resources
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentRegisterForm.resources
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentVotingForm.resources
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.SuperAdminDashboard.resources
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.GenerateResource.cache
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfoInputs.cache
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfo.cs
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.CoreCompileInputs.cache
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCa.5D70FBEB.Up2Date
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\refint\SecureCampusVoting.dll
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.genruntimeconfig.cache
+C:\Users\Egonio\Desktop\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\ref\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.exe
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.deps.json
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.runtimeconfig.json
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.AssemblyReference.cache
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminDashboard.resources
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.CheckVotingStatusForm.resources
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.LoginForm.resources
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ResultsForm.resources
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ServerConfigForm.resources
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentRegisterForm.resources
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentVotingForm.resources
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.SuperAdminDashboard.resources
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.GenerateResource.cache
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfoInputs.cache
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfo.cs
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.CoreCompileInputs.cache
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCa.5D70FBEB.Up2Date
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\refint\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.pdb
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.genruntimeconfig.cache
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\ref\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentForgotPasswordForm.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.exe
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.deps.json
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.runtimeconfig.json
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.pdb
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\Google.Protobuf.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\MySql.Data.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\ZstdSharp.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.AssemblyReference.cache
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminDashboard.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.CheckVotingStatusForm.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.LoginForm.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ResultsForm.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ServerConfigForm.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentForgotPasswordForm.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentRegisterForm.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentVotingForm.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.SuperAdminDashboard.resources
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.GenerateResource.cache
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.GeneratedMSBuildEditorConfig.editorconfig
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfoInputs.cache
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfo.cs
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.CoreCompileInputs.cache
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCa.5D70FBEB.Up2Date
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\refint\SecureCampusVoting.dll
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.pdb
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.genruntimeconfig.cache
+E:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\ref\SecureCampusVoting.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.exe
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.deps.json
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.runtimeconfig.json
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\SecureCampusVoting.pdb
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\Google.Protobuf.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\MySql.Data.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\ZstdSharp.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.AssemblyReference.cache
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminDashboard.resources
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.CheckVotingStatusForm.resources
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.LoginForm.resources
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ResultsForm.resources
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ServerConfigForm.resources
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentForgotPasswordForm.resources
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentRegisterForm.resources
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.StudentVotingForm.resources
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.SuperAdminDashboard.resources
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.GenerateResource.cache
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.GeneratedMSBuildEditorConfig.editorconfig
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfoInputs.cache
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AssemblyInfo.cs
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.csproj.CoreCompileInputs.cache
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCa.5D70FBEB.Up2Date
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\refint\SecureCampusVoting.dll
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.pdb
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.genruntimeconfig.cache
+D:\USB Drive\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\ref\SecureCampusVoting.dll
+C:\Users\Noel\Desktop\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.RoleAccessForm.resources
+C:\Users\Noel\Desktop\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminAppealForm.resources
+C:\Users\Noel\Desktop\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.AdminAppealReviewForm.resources
+C:\Users\Noel\Desktop\Files for sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\obj\Debug\net10.0-windows\SecureCampusVoting.ManageAdminsForm.resources

@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\Noel\Desktop\Files for Sir Rivas\CampusVoting\SecureCampusVoting\SecureCampusVoting\Properties\PublishProfiles\FolderProfile5.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="AdminAppealForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminAppealReviewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AuditLogsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="CheckVotingStatusForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ManageAdminsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ManageCandidatesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ManageStudentsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ResultsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="RoleAccessForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ServerConfigForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StudentForgotPasswordForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StudentRegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StudentVotingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SuperAdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

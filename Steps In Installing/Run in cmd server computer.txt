@@ -1,0 +1,10 @@
+setx SCV_EMAIL_ADDRESS "natsukilondres@gmail.com"
+setx SCV_EMAIL_APP_PASSWORD "tcsa qjre ktde gosl"
+
+
+
+
+After
+
+echo %SCV_EMAIL_ADDRESS%
+echo %SCV_EMAIL_APP_PASSWORD%

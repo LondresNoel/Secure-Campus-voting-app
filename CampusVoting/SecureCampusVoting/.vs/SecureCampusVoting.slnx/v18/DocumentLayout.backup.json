@@ -1,0 +1,433 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\serverconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\serverconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\securecampusvoting\\serverconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\serverconfigform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\manageadminsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\manageadminsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\superadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\superadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\adminappealform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\adminappealform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\securecampusvoting\\manageadminsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\manageadminsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\securecampusvoting\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\adminappealreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\adminappealreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\securecampusvoting\\adminappealreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\adminappealreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\securecampusvoting\\adminappealform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\adminappealform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\studentforgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\studentforgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\roleaccessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\roleaccessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\securecampusvoting\\roleaccessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\roleaccessform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\helpers\\accesscontrolhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\helpers\\accesscontrolhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\helpers\\databasebackuphelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\helpers\\databasebackuphelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\securecampusvoting\\studentforgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\studentforgotpasswordform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\studentregisterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\studentregisterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\securecampusvoting\\studentregisterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\studentregisterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\securecampusvoting\\superadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\superadmindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\studentregisterform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\studentregisterform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\helpers\\serveremailworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\helpers\\serveremailworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\helpers\\verificationrequesthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\helpers\\verificationrequesthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\helpers\\emailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\helpers\\emailhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|c:\\users\\noel\\desktop\\files for sir rivas\\campusvoting\\securecampusvoting\\securecampusvoting\\helpers\\securityhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7617D6B7-3DD6-6DCD-C472-3035F76CD7C7}|SecureCampusVoting\\SecureCampusVoting.csproj|solutionrelative:securecampusvoting\\helpers\\securityhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ServerConfigForm.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\ServerConfigForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\ServerConfigForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\ServerConfigForm.cs",
+              "RelativeToolTip": "SecureCampusVoting\\ServerConfigForm.cs",
+              "ViewState": "AgIAAD8BAAAAAAAAAAAAwFYBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T14:03:51.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServerConfigForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\ServerConfigForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\ServerConfigForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\ServerConfigForm.cs [Design]",
+              "RelativeToolTip": "SecureCampusVoting\\ServerConfigForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T14:03:48.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManageAdminsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\ManageAdminsForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\ManageAdminsForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\ManageAdminsForm.cs [Design]",
+              "RelativeToolTip": "SecureCampusVoting\\ManageAdminsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T09:01:48.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\LoginForm.cs [Design]",
+              "RelativeToolTip": "SecureCampusVoting\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T15:06:07.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManageAdminsForm.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\ManageAdminsForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\ManageAdminsForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\ManageAdminsForm.cs",
+              "RelativeToolTip": "SecureCampusVoting\\ManageAdminsForm.cs",
+              "ViewState": "AgIAAJsEAAAAAAAAAAAxwLIEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T10:03:06.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminAppealForm.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminAppealForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\AdminAppealForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminAppealForm.cs",
+              "RelativeToolTip": "SecureCampusVoting\\AdminAppealForm.cs",
+              "ViewState": "AgIAADsBAAAAAAAAAAAAwFIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T08:50:08.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SuperAdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\SuperAdminDashboard.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\SuperAdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\SuperAdminDashboard.cs",
+              "RelativeToolTip": "SecureCampusVoting\\SuperAdminDashboard.cs",
+              "ViewState": "AgIAAI8DAAAAAAAAAAAAwKYDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T11:39:35.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\LoginForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\LoginForm.cs",
+              "RelativeToolTip": "SecureCampusVoting\\LoginForm.cs",
+              "ViewState": "AgIAAHMEAAAAAAAAAAAAwIoEAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T08:27:56.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminAppealReviewForm.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminAppealReviewForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\AdminAppealReviewForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminAppealReviewForm.cs",
+              "RelativeToolTip": "SecureCampusVoting\\AdminAppealReviewForm.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwIgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T08:51:02.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminAppealReviewForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminAppealReviewForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\AdminAppealReviewForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminAppealReviewForm.cs [Design]",
+              "RelativeToolTip": "SecureCampusVoting\\AdminAppealReviewForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T08:50:56.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminAppealForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminAppealForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\AdminAppealForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminAppealForm.cs [Design]",
+              "RelativeToolTip": "SecureCampusVoting\\AdminAppealForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T08:49:11.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RoleAccessForm.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\RoleAccessForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\RoleAccessForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\RoleAccessForm.cs",
+              "RelativeToolTip": "SecureCampusVoting\\RoleAccessForm.cs",
+              "ViewState": "AgIAAEkCAAAAAAAAAAAowGMCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T14:05:08.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoleAccessForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\RoleAccessForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\RoleAccessForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\RoleAccessForm.cs [Design]",
+              "RelativeToolTip": "SecureCampusVoting\\RoleAccessForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T14:05:00.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentForgotPasswordForm.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentForgotPasswordForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\StudentForgotPasswordForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentForgotPasswordForm.cs",
+              "RelativeToolTip": "SecureCampusVoting\\StudentForgotPasswordForm.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T12:59:35.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AccessControlHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\AccessControlHelper.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\Helpers\\AccessControlHelper.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\AccessControlHelper.cs",
+              "RelativeToolTip": "SecureCampusVoting\\Helpers\\AccessControlHelper.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAowGkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T14:04:09.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\AdminDashboard.cs",
+              "RelativeToolTip": "SecureCampusVoting\\AdminDashboard.cs",
+              "ViewState": "AgIAANgDAAAAAAAAAAAowPIDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T09:23:39.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DatabaseBackupHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\DatabaseBackupHelper.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\Helpers\\DatabaseBackupHelper.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\DatabaseBackupHelper.cs",
+              "RelativeToolTip": "SecureCampusVoting\\Helpers\\DatabaseBackupHelper.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAowJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T13:23:15.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StudentForgotPasswordForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentForgotPasswordForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\StudentForgotPasswordForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentForgotPasswordForm.cs [Design]",
+              "RelativeToolTip": "SecureCampusVoting\\StudentForgotPasswordForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T12:59:32.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StudentRegisterForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentRegisterForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\StudentRegisterForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentRegisterForm.cs [Design]",
+              "RelativeToolTip": "SecureCampusVoting\\StudentRegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T12:19:05.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StudentRegisterForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentRegisterForm.Designer.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\StudentRegisterForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentRegisterForm.Designer.cs",
+              "RelativeToolTip": "SecureCampusVoting\\StudentRegisterForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T12:18:54.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ServerEmailWorker.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\ServerEmailWorker.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\Helpers\\ServerEmailWorker.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\ServerEmailWorker.cs",
+              "RelativeToolTip": "SecureCampusVoting\\Helpers\\ServerEmailWorker.cs",
+              "ViewState": "AgIAAOQAAAAAAAAAAAAcwN8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T11:38:45.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StudentRegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentRegisterForm.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\StudentRegisterForm.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\StudentRegisterForm.cs",
+              "RelativeToolTip": "SecureCampusVoting\\StudentRegisterForm.cs",
+              "ViewState": "AgIAAFECAAAAAAAAAAAgwGkCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T10:01:29.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SuperAdminDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\SuperAdminDashboard.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\SuperAdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\SuperAdminDashboard.cs [Design]",
+              "RelativeToolTip": "SecureCampusVoting\\SuperAdminDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T12:25:39.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "VerificationRequestHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\VerificationRequestHelper.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\Helpers\\VerificationRequestHelper.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\VerificationRequestHelper.cs",
+              "RelativeToolTip": "SecureCampusVoting\\Helpers\\VerificationRequestHelper.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAADwv4AAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T11:32:10.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EmailHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\EmailHelper.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\Helpers\\EmailHelper.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\EmailHelper.cs",
+              "RelativeToolTip": "SecureCampusVoting\\Helpers\\EmailHelper.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T10:58:24.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SecurityHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\SecurityHelper.cs",
+              "RelativeDocumentMoniker": "SecureCampusVoting\\Helpers\\SecurityHelper.cs",
+              "ToolTip": "C:\\Users\\Noel\\Desktop\\Files for sir Rivas\\CampusVoting\\SecureCampusVoting\\SecureCampusVoting\\Helpers\\SecurityHelper.cs",
+              "RelativeToolTip": "SecureCampusVoting\\Helpers\\SecurityHelper.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAowG8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T10:00:32.778Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
